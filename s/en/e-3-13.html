@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="A controlled study of 47 participants coding with an early AI assistant caught a classic automation trap: on designated security-sensitive tasks, assistant users turned in insecure code significantly more often—while expressing higher confidence that their solutions were secure. Clean formatting plus code that compiles on the first try is potent sedative for human vigilance.">
+<title>Before merging AI-assisted code touching auth, crypto, or data access, run static quality checks and a manual least-privilege review · Carbon Survival Guide</title>
+<link rel="canonical" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-3-13.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-3-13.html">
+<link rel="alternate" hreflang="en" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-3-13.html">
+<link rel="alternate" hreflang="x-default" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-3-13.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Carbon Survival Guide">
+<meta property="og:title" content="Before merging AI-assisted code touching auth, crypto, or data access, run static quality checks and a manual least-privilege review">
+<meta property="og:description" content="A controlled study of 47 participants coding with an early AI assistant caught a classic automation trap: on designated security-sensitive tasks, assistant users turned in insecure code significantly more often—while expressing higher confidence that their solutions were secure. Clean formatting plus code that compiles on the first try is potent sedative for human vigilance.">
+<meta property="og:url" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-3-13.html">
+<meta property="og:image" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-3-13.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Before merging AI-assisted code touching auth, crypto, or data access, run static quality checks and a manual least-privilege review">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-3-13.png">
+<style>
+body{font:17px/1.75 system-ui,sans-serif;margin:0 auto;max-width:41rem;padding:3em 1.25em;color:#22242e;background:#fff;overflow-wrap:anywhere}h1{font-size:1.75rem;line-height:1.4}h2{font-size:1rem;margin-bottom:0}h2+p{margin-top:4px}a{color:#3451b2}a:last-child{display:inline-block;margin-top:1em}p.lead{border-left:3px solid #3451b2;background:#f1f3fa;padding:14px 18px}
+</style></head><body>
+<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#e-3-13">Carbon Survival Guide</a> · <a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-3-13.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><h1>Before merging AI-assisted code touching auth, crypto, or data access, run static quality checks and a manual least-privilege review</h1>
+<p class="lead">A controlled study of 47 participants coding with an early AI assistant caught a classic automation trap: on designated security-sensitive tasks, assistant users turned in insecure code significantly more often—while expressing higher confidence that their solutions were secure. Clean formatting plus code that compiles on the first try is potent sedative for human vigilance.</p>
+<h2>Cost</h2><p>Open-source linters and static analysis tools cost zero cash; initial pipeline setup takes roughly half an hour, plus a few focused minutes of manual permission review before each merge.</p><h2>Payoff &amp; evidence</h2><p>Stanford researchers (Perry et al., arXiv:2211.03622 / ACM CCS &#x27;23) conducted a controlled user study with 47 participants completing designated security-relevant programming tasks (covering cryptographic library calls, SQL queries, path handling, and sandboxing) with or without an early Codex-based AI assistant (davinci-codex). Participants with access to the assistant produced significantly less secure solutions across multiple tasks yet were more likely to rate their own code as secure. (Note: findings come from 47 participants using an early Codex model on specific standalone prompts and cannot be generalized wholesale to every modern model or codebase, though the human-factors warning around over-trusting fluent generated code remains directly relevant.)</p><h2>Notes</h2><p>A code model optimizes first for plausible syntax that runs cleanly, and it won&#x27;t take the pager call when production breaks. Hard-wire standard defensive hygiene into your review checklist: enforce automated type-checking, dependency audits, and static quality analysis in CI, and manually verify input validation, parameterized queries, secret handling, and least-privilege scopes on every auth, payment, or database diff before approving a merge.</p><h2>Sources</h2><ul><li><a href="https://arxiv.org/abs/2211.03622">Perry et al. · Do Users Write More Insecure Code with AI Assistants? · arXiv:2211.03622</a></li></ul>
+<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#e-3-13">Open entry and references →</a>
+<script>if(location.protocol==='https:'||location.protocol==='http:')location.replace("../../?lang=en#e-3-13");else if(location.protocol==='file:')location.replace("../../index.html?lang=en#e-3-13");</script>
+</body></html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="LLM-integrated apps share a structural blind spot flagged across the security community: models struggle to maintain a hard boundary between your trusted instructions and untrusted text fetched from incoming emails, documents, or web pages. Wiring &quot;auto-read external inputs&quot; straight into &quot;auto-send messages, edit files, or spend money&quot; without a human gate leaves your keys hanging on the outside of the door.">
+<title>Strip auto-execute permissions from AI assistants that read external emails or web pages—require manual approval before sending, paying, or deleting · Carbon Survival Guide</title>
+<link rel="canonical" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-4-17.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-4-17.html">
+<link rel="alternate" hreflang="en" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-4-17.html">
+<link rel="alternate" hreflang="x-default" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-4-17.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Carbon Survival Guide">
+<meta property="og:title" content="Strip auto-execute permissions from AI assistants that read external emails or web pages—require manual approval before sending, paying, or deleting">
+<meta property="og:description" content="LLM-integrated apps share a structural blind spot flagged across the security community: models struggle to maintain a hard boundary between your trusted instructions and untrusted text fetched from incoming emails, documents, or web pages. Wiring &quot;auto-read external inputs&quot; straight into &quot;auto-send messages, edit files, or spend money&quot; without a human gate leaves your keys hanging on the outside of the door.">
+<meta property="og:url" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-4-17.html">
+<meta property="og:image" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-4-17.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Strip auto-execute permissions from AI assistants that read external emails or web pages—require manual approval before sending, paying, or deleting">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-4-17.png">
+<style>
+body{font:17px/1.75 system-ui,sans-serif;margin:0 auto;max-width:41rem;padding:3em 1.25em;color:#22242e;background:#fff;overflow-wrap:anywhere}h1{font-size:1.75rem;line-height:1.4}h2{font-size:1rem;margin-bottom:0}h2+p{margin-top:4px}a{color:#3451b2}a:last-child{display:inline-block;margin-top:1em}p.lead{border-left:3px solid #3451b2;background:#f1f3fa;padding:14px 18px}
+</style></head><body>
+<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#e-4-17">Carbon Survival Guide</a> · <a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-4-17.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><h1>Strip auto-execute permissions from AI assistants that read external emails or web pages—require manual approval before sending, paying, or deleting</h1>
+<p class="lead">LLM-integrated apps share a structural blind spot flagged across the security community: models struggle to maintain a hard boundary between your trusted instructions and untrusted text fetched from incoming emails, documents, or web pages. Wiring &quot;auto-read external inputs&quot; straight into &quot;auto-send messages, edit files, or spend money&quot; without a human gate leaves your keys hanging on the outside of the door.</p>
+<h2>Cost</h2><p>Zero cost; takes three minutes in your AI assistant and plugin settings to revoke automatic write permissions and turn on explicit confirmation prompts.</p><h2>Payoff &amp; evidence</h2><p>Foundational security research (Greshake et al., arXiv:2302.12173 / ACM AISec &#x27;23) and the OWASP Top 10 for Large Language Model Applications (LLM01: Prompt Injection) identify indirect prompt injection as a core architectural risk whenever LLM applications ingest untrusted external content such as web pages or emails, potentially steering downstream tool invocations. Standard defensive guidance emphasizes least-privilege access for connected tools, separating untrusted inputs from sensitive data scopes, and enforcing explicit human-in-the-loop confirmation before high-impact actions. (Note: no configuration offers a 100% guarantee against prompt injection; the practical goal is constraining blast radius through least privilege and manual review.)</p><h2>Notes</h2><p>Audit your own workspace integrations around one blunt rule of thumb: assistants that summarize external web content or untrusted inboxes get read-only scopes—keep them disconnected from payment rails and sensitive vaults. Whenever a tool wants to send an external message, modify critical files, or move money, require an explicit prompt where your own eyes verify the exact payload before clicking Confirm.</p><h2>Sources</h2><ul><li><a href="https://genai.owasp.org/llmrisk2023-24/llm01-24-prompt-injection/">OWASP · LLM01: Prompt Injection</a></li><li><a href="https://arxiv.org/abs/2302.12173">Greshake et al. · Indirect Prompt Injection · arXiv:2302.12173</a></li></ul>
+<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#e-4-17">Open entry and references →</a>
+<script>if(location.protocol==='https:'||location.protocol==='http:')location.replace("../../?lang=en#e-4-17");else if(location.protocol==='file:')location.replace("../../index.html?lang=en#e-4-17");</script>
+</body></html>
