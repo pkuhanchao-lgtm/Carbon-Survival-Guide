@@ -109,7 +109,7 @@
 证据 A · 性价比 极高 · 物理底线 · 控制权
 
 * [Mai et al. · Warning: Humans cannot reliably detect speech deepfakes (2023)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0285333)
-* [FTC · Scammers Use Fake Emergencies To Steal Your Money](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money)
+* [FTC · Scammers use AI to enhance their family emergency schemes](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes)
 * [Scamwatch Australia · How scammers use technology and AI](https://www.scamwatch.gov.au/stop-check-protect/help-to-spot-and-avoid-scams/how-scammers-use-technology-and-ai)
 
 ### [17. 给接入外部邮件与网页的 AI 助手砍掉自动执行权限，所有外发、转账与删改动作强制保留人工确认](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#e-4-17)

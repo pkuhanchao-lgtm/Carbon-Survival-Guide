@@ -109,7 +109,7 @@ Evidence B · Payoff High · Carbon Premium · Command Leverage
 Evidence A · Payoff Extreme · Physical Kill-Switch · Command Leverage
 
 * [Mai et al. · Warning: Humans cannot reliably detect speech deepfakes (2023)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0285333)
-* [FTC · Scammers Use Fake Emergencies To Steal Your Money](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money)
+* [FTC · Scammers use AI to enhance their family emergency schemes](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes)
 * [Scamwatch Australia · How scammers use technology and AI](https://www.scamwatch.gov.au/stop-check-protect/help-to-spot-and-avoid-scams/how-scammers-use-technology-and-ai)
 
 ### [17. Strip auto-execute permissions from AI assistants that read external emails or web pages—require manual approval before sending, paying, or deleting](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#e-4-17)

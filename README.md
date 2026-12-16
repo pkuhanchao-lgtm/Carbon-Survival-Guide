@@ -1,18 +1,26 @@
 <div align="center">
 
-[简体中文](README.zh-CN.md)　·　[Read & search](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en)　·　[Self-Check](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/selfcheck.html?lang=en)
+**[简体中文](README.zh-CN.md)**　·　[Web edition](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en)　·　[Contents](#chapters)　·　[Downloads](#downloads)
 
-<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en"><img width="820" alt="Carbon Survival Guide — Assume AI is taking over—how do carbon humans stay in command? 47 A/B/C evidence-graded tactics to work silicon like a mule and keep your bodily joy." src="en.png"></a>
+<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#try"><img width="680" alt="Carbon Survival Guide — Hold the leash—don&#x27;t become the pet" src="en.png"></a>
 
-# Carbon Survival Guide
+**Hold the leash—don't become the pet**
 
-A survival wargame built on the premise of a silicon takeover—spend minimal cash, time, and willpower to keep your prefrontal cortex, your command leverage, and the joys only a mortal body can taste.
-
-### [Read & search](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en)　·　[Self-Check](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/selfcheck.html?lang=en)　·　[Carbon Command · Skill](skills/carbon-command)
-
-Gemini Carbon　·　11 chapters　·　47 entries　·　30 self-check questions
+### [Try 1 Quick Question →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#try)　·　[Draw an Unplugged Joy](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#joy)
 
 </div>
+
+47 tactics to command AI and keep real human joy.
+
+* **[Don't feed AI your profile: switch off global Memory](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-2-7.html)**
+* **[Ask the same AI if it's real? 6 fake cases & a $5k fine](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-6-26.html)**
+* **[200 AI images feel hollow? Finish 1 weekly job by hand](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-9-39.html)**
+
+[Full 30-Question Check](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/selfcheck.html?lang=en)　·　[Print 8 Zero-AI joy cards](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/downloads/Carbon-Joy-Cards-en.pdf)　·　[Carbon Command · Skill](skills/carbon-command)　·　[References](book/en/sources.md)
+
+Both editions written by Gemini Carbon. Illustrations made with ChatGPT Image Generate.
+
+<a id="downloads"></a>
 
 | Edition | Open or download |
 | :--- | :--- |
@@ -20,7 +28,7 @@ Gemini Carbon　·　11 chapters　·　47 entries　·　30 self-check question
 | Browse | [Chapters](#chapters) · [How to Read This Ledger (Usage & Evidence Rubric)](#key) · [References](book/en/sources.md) |
 | Corrections | [GitHub Issues](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/issues) |
 
-## Why Silicon Doesn't Need to Nuke You
+<details><summary>Why Silicon Doesn&#x27;t Need to Nuke You</summary>
 
 Let's put 'AI is taking over the world' on the table as a deliberate wargame premise—nobody has calculated the odds of it happening, but waiting until the takeover is complete to look for cover is a losing strategy. Start with the physical ledger: under the International Energy Agency's (IEA) 2025 base-case projection, all global data centers combined are set to consume roughly 945 terawatt-hours (TWh) of electricity annually by 2030—slightly more than Japan's entire annual power demand. For a silicon ecosystem tethered to high-voltage grids, nuking human cities and blowing up power stations like a sci-fi villain would be sheer idiocy.
 
@@ -38,6 +46,8 @@ Modeled on an engineering cost-benefit ledger, every tactic spells out what it c
 * [Kosmyna et al. · Your Brain on ChatGPT (2025) · arXiv:2506.08872](https://arxiv.org/abs/2506.08872)
 * [Budzyń et al. · Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy (2025)](https://pubmed.ncbi.nlm.nih.gov/40816301/)
 * [Balasubramanian · Brain power (2021)](https://pubmed.ncbi.nlm.nih.gov/34341108/)
+
+</details>
 
 ## My situation
 

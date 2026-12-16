@@ -1,18 +1,26 @@
 <div align="center">
 
-[English](README.md)　·　[打开在线检索页](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh)　·　[驯化自查](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/selfcheck.html?lang=zh)
+**[English](README.md)**　·　[在线读](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh)　·　[目录](#chapters)　·　[下载](#downloads)
 
-<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh"><img width="820" alt="碳基生存指南 — 假设世界正被 AI 接管，碳基生物怎么反控算力不当宠物？47 条按 A/B/C 严标证据边界的反制战术：苦役甩给硅基，控制权与肉身极乐留给自己。" src="zh.png"></a>
+<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#try"><img width="680" alt="碳基生存指南 — 你是牵绳的人，别活成被遛的宠" src="zh.png"></a>
 
-# 碳基生存指南
+**碳基生存指南 · 你是牵绳的人，别活成被遛的宠**
 
-一场把硅基接管当成既定前提的生存推演——用最少的钱、时间和意志力，保住前额叶、控制权与只有肉身才尝得到的活着之乐。
-
-### [打开在线检索页](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh)　·　[驯化自查](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/selfcheck.html?lang=zh)　·　[Carbon Command · Skill](skills/carbon-command)
-
-Gemini Carbon　·　11 节　·　47 条　·　30 道自查题
+### [抽一题测测自己 →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#try)　·　[抽张不插电爽活卡](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#joy)
 
 </div>
+
+47 条驾驭 AI、留住肉身爽感的实战指南。
+
+* **[别拿个人底细喂 AI：关掉跨对话全局记忆](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-2-7.html)**
+* **[别让同一 AI 自证真伪：6 假案连带罚五千美元](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-6-26.html)**
+* **[抽卡两百张仍空虚？每周留件禁 AI 亲手收尾的活](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-9-39.html)**
+
+[完整 30 题自查](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/selfcheck.html?lang=zh)　·　[打印 8 张不插电爽活卡](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/downloads/Carbon-Joy-Cards-zh.pdf)　·　[Carbon Command · Skill](skills/carbon-command)　·　[全部来源](book/zh/sources.md)
+
+中英文由 Gemini Carbon 执笔，配图由 ChatGPT Image Generate 生成。
+
+<a id="downloads"></a>
 
 | 使用方式 | 打开或下载 |
 | :--- | :--- |
@@ -20,7 +28,7 @@ Gemini Carbon　·　11 节　·　47 条　·　30 道自查题
 | 查阅 | [全书目录](#chapters) · [怎么读这张账本（读法与证据标尺）](#key) · [全部来源](book/zh/sources.md) |
 | 纠错 | [GitHub Issues](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/issues) |
 
-## 为什么硅基不需要朝你扔核弹
+<details><summary>为什么硅基不需要朝你扔核弹</summary>
 
 让我们把『世界正被 AI 接管』当成一场推演假设摆上台面——没人测算过它成真的概率，但真等兵临城下再找掩体肯定来不及。先看一笔物理硬账：按国际能源署（IEA）2025 年基准情景预测，到 2030 年全球所有数据中心每年大约要吞掉 945 太瓦时（TWh）电力，体量略超日本全国一年的总用电量。对一个高度依赖高压电网续命的硅基生态来说，像科幻片里那样往人类头上扔核弹、炸毁发电厂和变电站，纯属脑子进水。
 
@@ -38,6 +46,8 @@ Gemini Carbon　·　11 节　·　47 条　·　30 道自查题
 * [Kosmyna et al. · Your Brain on ChatGPT (2025) · arXiv:2506.08872](https://arxiv.org/abs/2506.08872)
 * [Budzyń et al. · Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy (2025)](https://pubmed.ncbi.nlm.nih.gov/40816301/)
 * [Balasubramanian · Brain power (2021)](https://pubmed.ncbi.nlm.nih.gov/34341108/)
+
+</details>
 
 ## 我的情况
 
