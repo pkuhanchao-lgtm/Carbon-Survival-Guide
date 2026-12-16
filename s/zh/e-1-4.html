@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="遇到拿不准的消息丢给 AI 聊几句，当场确实能帮你少信假新闻；但四周实验测下来，一旦把 AI 撤掉让你自己面对新材料，你独立识破假消息的本事并没有沉淀下来。让它直接喂结论，等于替你挡了一枪，却没给你留下一件防弹衣。">
+<title>拿 AI 核查真假消息时，禁止直接问「这是真的假的」，改成让它先反问你破绽在哪 · 碳基生存指南</title>
+<link rel="canonical" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-1-4.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-1-4.html">
+<link rel="alternate" hreflang="en" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-1-4.html">
+<link rel="alternate" hreflang="x-default" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-1-4.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="碳基生存指南">
+<meta property="og:title" content="拿 AI 核查真假消息时，禁止直接问「这是真的假的」，改成让它先反问你破绽在哪">
+<meta property="og:description" content="遇到拿不准的消息丢给 AI 聊几句，当场确实能帮你少信假新闻；但四周实验测下来，一旦把 AI 撤掉让你自己面对新材料，你独立识破假消息的本事并没有沉淀下来。让它直接喂结论，等于替你挡了一枪，却没给你留下一件防弹衣。">
+<meta property="og:url" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-1-4.html">
+<meta property="og:image" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-1-4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="拿 AI 核查真假消息时，禁止直接问「这是真的假的」，改成让它先反问你破绽在哪">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-1-4.png">
+<style>
+body{font:17px/1.75 system-ui,sans-serif;margin:0 auto;max-width:41rem;padding:3em 1.25em;color:#22242e;background:#fff;overflow-wrap:anywhere}h1{font-size:1.75rem;line-height:1.4}h2{font-size:1rem;margin-bottom:0}h2+p{margin-top:4px}a{color:#3451b2}a:last-child{display:inline-block;margin-top:1em}p.lead{border-left:3px solid #3451b2;background:#f1f3fa;padding:14px 18px}
+</style></head><body>
+<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#e-1-4">碳基生存指南</a> · <a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-1-4.html" hreflang="en" lang="en">English</a><h1>拿 AI 核查真假消息时，禁止直接问「这是真的假的」，改成让它先反问你破绽在哪</h1>
+<p class="lead">遇到拿不准的消息丢给 AI 聊几句，当场确实能帮你少信假新闻；但四周实验测下来，一旦把 AI 撤掉让你自己面对新材料，你独立识破假消息的本事并没有沉淀下来。让它直接喂结论，等于替你挡了一枪，却没给你留下一件防弹衣。</p>
+<h2>成本</h2><p>不花钱，只需要在你的全局自定义指令（System Prompt）里加两行规矩，几分钟一次配好长期生效。</p><h2>收益与证据</h2><p>麻省理工学院媒体实验室一项为期 4 周的多阶段受控实验（arXiv:2510.01537，摘要报告 67 名受试者与数千轮人机对话判定），区分测试了「有 AI 对话辅助时的真假新闻判断」与「撤除 AI 后面对全新材料的独立辨识表现」。研究一致显示：AI 对话介入当下能有效降低受试者对虚假信息的采信，带来即时的有辅助判断改善；但经过 4 周交互后撤掉 AI 再测，这种辅助收益并未可靠地转化为持久的个人独立辨伪能力。（注：该预印本不同版本间具体明细数字存在微小差异，此处仅取其稳健定性结论；同时原实验测的是常规对话核查而非苏格拉底反问法本身——改成「强制 AI 先反问你漏洞」是受研究者讨论启发设计的反制玩法，尚未经独立随机试验单独核验效应量。）</p><h2>备注</h2><p>既然直接喂答案练不出你的免疫系统，那就改掉交互协议。复制这句塞进你的系统提示词：「当我发给你任何待核实的信息时，先不要直接给出真假结论；请先列出我最该核查的三个潜在破绽或冲突点反问我，等我给出判断后再补充证据与反证。」</p><h2>来源</h2><ul><li><a href="https://arxiv.org/abs/2510.01537">Rani et al. · Dialogues with AI Reduce Beliefs in Misinformation but Build No Lasting Discernment Skills · arXiv:2510.01537</a></li></ul>
+<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#e-1-4">打开本条与参考资料 →</a>
+<script>if(location.protocol==='https:'||location.protocol==='http:')location.replace("../../?lang=zh#e-1-4");else if(location.protocol==='file:')location.replace("../../index.html?lang=zh#e-1-4");</script>
+</body></html>

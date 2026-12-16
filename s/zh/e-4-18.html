@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="高仿钓鱼页面和拟声话术很容易哄人亲手敲进 6 位短信验证码，但面对符合 FIDO2 标准的通行密钥或硬件安全密钥时，密码学域名绑定会在底层替你拦一道：假网站域名只要差一个字母，认证器根本不会生成有效签名。">
+<title>核实好账户恢复通道后，把核心账户从短信验证码升级为抗钓鱼的通行密钥（Passkey）或硬件安全密钥 · 碳基生存指南</title>
+<link rel="canonical" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-4-18.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-4-18.html">
+<link rel="alternate" hreflang="en" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-4-18.html">
+<link rel="alternate" hreflang="x-default" href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-4-18.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="碳基生存指南">
+<meta property="og:title" content="核实好账户恢复通道后，把核心账户从短信验证码升级为抗钓鱼的通行密钥（Passkey）或硬件安全密钥">
+<meta property="og:description" content="高仿钓鱼页面和拟声话术很容易哄人亲手敲进 6 位短信验证码，但面对符合 FIDO2 标准的通行密钥或硬件安全密钥时，密码学域名绑定会在底层替你拦一道：假网站域名只要差一个字母，认证器根本不会生成有效签名。">
+<meta property="og:url" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-4-18.html">
+<meta property="og:image" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-4-18.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="核实好账户恢复通道后，把核心账户从短信验证码升级为抗钓鱼的通行密钥（Passkey）或硬件安全密钥">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-4-18.png">
+<style>
+body{font:17px/1.75 system-ui,sans-serif;margin:0 auto;max-width:41rem;padding:3em 1.25em;color:#22242e;background:#fff;overflow-wrap:anywhere}h1{font-size:1.75rem;line-height:1.4}h2{font-size:1rem;margin-bottom:0}h2+p{margin-top:4px}a{color:#3451b2}a:last-child{display:inline-block;margin-top:1em}p.lead{border-left:3px solid #3451b2;background:#f1f3fa;padding:14px 18px}
+</style></head><body>
+<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#e-4-18">碳基生存指南</a> · <a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-4-18.html" hreflang="en" lang="en">English</a><h1>核实好账户恢复通道后，把核心账户从短信验证码升级为抗钓鱼的通行密钥（Passkey）或硬件安全密钥</h1>
+<p class="lead">高仿钓鱼页面和拟声话术很容易哄人亲手敲进 6 位短信验证码，但面对符合 FIDO2 标准的通行密钥或硬件安全密钥时，密码学域名绑定会在底层替你拦一道：假网站域名只要差一个字母，认证器根本不会生成有效签名。</p>
+<h2>成本</h2><p>用手机或电脑自带系统开启通行密钥（Passkey）不花钱，每个核心账号设置加上核对恢复选项约 5 分钟；如果给极高敏账户另配两把实体硬件安全密钥（一主一备），花费约几百元。</p><h2>收益与证据</h2><p>美国国家标准与技术研究院（NIST）于 2025 年 7 月正式发布的《数字身份指南》（NIST SP 800-63B-4 最终版）及 FIDO 联盟规范明确区分了传统一次性短信/动态口令与基于公钥密码学和源绑定（Origin-bound）的抗钓鱼认证机制。通行密钥（Passkeys / FIDO2 凭据）分为两类形态：一类是可通过云端密码管理器跨设备同步的可同步通行密钥（Synced passkeys），兼顾抗钓鱼与防丢易用性；另一类是严格绑定单一硬件芯片的设备绑定通行密钥（Device-bound passkeys，如实体硬件安全密钥），满足更高隔离等级需求。（注：「抗钓鱼」专门针对伪造域名与中间人骗取凭据，并不代表账户绝对安全——恶意软件感染终端、会话 Cookie 被盗或脆弱的账户找回流程依然是风险面；切换任何验证手段前，必须先检查并妥善保管备用认证器与账户恢复码，严防单点损坏把自己锁死，且绝不可向任何人或任何对话框泄露恢复码。）</p><h2>备注</h2><p>升级动作一定要按防锁死顺序走：第一步，先检查目标账户的回退与恢复机制，生成官方恢复码或绑好第二台备用设备/第二把备用硬件钥匙，离线妥善收好；第二步，再开启 Passkey 或硬件安全密钥替换脆弱的短信验证；第三步，死守铁律——恢复码、助记词与备用密钥属于最高机密，任何客服、亲友来电或 AI 助手索要一律拒绝。</p><h2>来源</h2><ul><li><a href="https://pages.nist.gov/800-63-4/sp800-63b.html">NIST · Digital Identity Guidelines, SP 800-63B-4 (2025)</a></li><li><a href="https://fidoalliance.org/passkeys/">FIDO Alliance · Passkeys</a></li></ul>
+<a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#e-4-18">打开本条与参考资料 →</a>
+<script>if(location.protocol==='https:'||location.protocol==='http:')location.replace("../../?lang=zh#e-4-18");else if(location.protocol==='file:')location.replace("../../index.html?lang=zh#e-4-18");</script>
+</body></html>
