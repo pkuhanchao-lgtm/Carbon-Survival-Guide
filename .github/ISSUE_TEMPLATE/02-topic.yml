@@ -1,0 +1,38 @@
+name: New topic · 新内容
+description: A question the guide has yet to answer · 这本书还没回答的问题
+body:
+- type: markdown
+  attributes:
+    value: '**Public issue · 公开反馈**
+
+
+      Omit personal data, internal documents and self-check answers. 请勿提交个人信息、内部资料或自查答案。'
+- type: dropdown
+  id: language
+  attributes:
+    label: Edition · 版本
+    options:
+    - English
+    - 简体中文
+    - Both · 两版
+  validations:
+    required: true
+- type: input
+  id: topic
+  attributes:
+    label: Topic · 主题
+  validations:
+    required: true
+- type: textarea
+  id: question
+  attributes:
+    label: Question and context · 问题与场景
+  validations:
+    required: true
+- type: textarea
+  id: source
+  attributes:
+    label: Public sources · 公开来源
+    description: DOI, URL, publication date or version · 文献编号、网址、日期或版本
+  validations:
+    required: false
