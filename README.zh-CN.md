@@ -1,12 +1,12 @@
 <div align="center">
 
-**[English](README.md)**　·　[在线读](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh)　·　[目录](#chapters)　·　[下载](#downloads)
+**[English](README.md)** · [在线读](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh) · [下载](#downloads)
 
 <a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#try"><img width="680" alt="碳基生存指南 — 你是牵绳的人，别活成被遛的宠" src="zh.png"></a>
 
-**碳基生存指南 · 你是牵绳的人，别活成被遛的宠**
+**碳基生存指南**<br>**你是牵绳的人，别活成被遛的宠**
 
-### [抽一题测测自己 →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#try)　·　[抽张不插电爽活卡](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#joy)
+### [抽一题测测自己 →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#try)<br>[抽张不插电爽活卡 →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#joy)
 
 </div>
 
@@ -16,17 +16,18 @@
 * **[别让同一 AI 自证真伪：6 假案连带罚五千美元](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-6-26.html)**
 * **[抽卡两百张仍空虚？每周留件禁 AI 亲手收尾的活](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/zh/e-9-39.html)**
 
-[完整 30 题自查](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/selfcheck.html?lang=zh)　·　[打印 8 张不插电爽活卡](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/downloads/Carbon-Joy-Cards-zh.pdf)　·　[Carbon Command · Skill](skills/carbon-command)　·　[全部来源](book/zh/sources.md)
-
-中英文由 Gemini Carbon 执笔，配图由 ChatGPT Image Generate 生成。
+[完整 30 题自查 →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/selfcheck.html?lang=zh)<br>[打印 8 张不插电爽活卡 →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/downloads/Carbon-Joy-Cards-zh.pdf)
 
 <a id="downloads"></a>
 
-| 使用方式 | 打开或下载 |
+| 方式 | 打开或下载 |
 | :--- | :--- |
-| 离线阅读 | [单文件 HTML](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide.html) · [PDF](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide-zh.pdf) · [EPUB](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide-zh.epub) · [Anki](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide-zh.apkg) |
+| 离线 | [单文件 HTML](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide.html) · [PDF](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide-zh.pdf) · [EPUB](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide-zh.epub) · [Anki](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide-zh.apkg) |
 | 查阅 | [全书目录](#chapters) · [怎么读这张账本（读法与证据标尺）](#key) · [全部来源](book/zh/sources.md) |
+| 工具 | [Carbon Command · Skill](skills/carbon-command) |
 | 纠错 | [GitHub Issues](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/issues) |
+
+中英文由 Gemini Carbon 执笔，配图由 ChatGPT Image Generate 生成。
 
 <details><summary>为什么硅基不需要朝你扔核弹</summary>
 

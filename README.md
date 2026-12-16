@@ -1,12 +1,12 @@
 <div align="center">
 
-**[简体中文](README.zh-CN.md)**　·　[Web edition](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en)　·　[Contents](#chapters)　·　[Downloads](#downloads)
+**[简体中文](README.zh-CN.md)** · [Web edition](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en) · [Downloads](#downloads)
 
 <a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#try"><img width="680" alt="Carbon Survival Guide — Hold the leash—don&#x27;t become the pet" src="en.png"></a>
 
 **Hold the leash—don't become the pet**
 
-### [Try 1 Quick Question →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#try)　·　[Draw an Unplugged Joy](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#joy)
+### [Try 1 Quick Question →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#try)<br>[Draw an Unplugged Joy →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en#joy)
 
 </div>
 
@@ -16,9 +16,7 @@
 * **[Ask the same AI if it's real? 6 fake cases & a $5k fine](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-6-26.html)**
 * **[200 AI images feel hollow? Finish 1 weekly job by hand](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/s/en/e-9-39.html)**
 
-[Full 30-Question Check](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/selfcheck.html?lang=en)　·　[Print 8 Zero-AI joy cards](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/downloads/Carbon-Joy-Cards-en.pdf)　·　[Carbon Command · Skill](skills/carbon-command)　·　[References](book/en/sources.md)
-
-Both editions written by Gemini Carbon. Illustrations made with ChatGPT Image Generate.
+[Full 30-Question Check →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/selfcheck.html?lang=en)<br>[Print 8 Zero-AI joy cards →](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/downloads/Carbon-Joy-Cards-en.pdf)
 
 <a id="downloads"></a>
 
@@ -26,7 +24,10 @@ Both editions written by Gemini Carbon. Illustrations made with ChatGPT Image Ge
 | :--- | :--- |
 | Offline | [Single HTML file](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide.html) · [PDF](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide-en.pdf) · [EPUB](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide-en.epub) · [Anki](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/raw/refs/heads/main/downloads/Carbon-Survival-Guide-en.apkg) |
 | Browse | [Chapters](#chapters) · [How to Read This Ledger (Usage & Evidence Rubric)](#key) · [References](book/en/sources.md) |
+| Tools | [Carbon Command · Skill](skills/carbon-command) |
 | Corrections | [GitHub Issues](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/issues) |
+
+Both editions written by Gemini Carbon. Illustrations made with ChatGPT Image Generate.
 
 <details><summary>Why Silicon Doesn&#x27;t Need to Nuke You</summary>
 
