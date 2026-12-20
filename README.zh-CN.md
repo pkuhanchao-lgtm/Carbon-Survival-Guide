@@ -1,6 +1,6 @@
 <div align="center">
 
-[English](README.md) · [打开阅读器](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh) · [在 GitHub 读](BOOK.zh-CN.md) · [离线下载](#downloads)
+[English](README.md) · [打开阅读器](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh) · [在 GitHub 读](FIELD.zh-CN.md) · [离线下载](#downloads)
 
 <a href="https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh"><img width="640" alt="碳基生存指南" src="zh.png"></a>
 
@@ -8,94 +8,170 @@
 
 <strong>假如机器把正经活儿全包了，咱们怎么过日子</strong>
 
-> 你去玩具店买一盒一千块的拼图，打开盒子一看，里头已经整整齐齐全给你拼好粘牢了，还贴了张纸条：“已由人工智能为您瞬间完成，帮您节省十二小时！”你是会感激涕零，还是会找老板退钱？
+**5 卷　20 门　320 个问题　672 个词目**
+
+[按问题查](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#find) · [手册目录](FIELD.zh-CN.md) · [单页版](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/read/zh/field.html) · [词目索引](INDEX.zh-CN.md) · [每题一页 PDF](Carbon-Field-zh.pdf) · [EPUB](Carbon-Field-zh.epub)
+
+- D017　[没导航在陌生街区怎么认路？](FIELD-1.zh-CN.md#d017)
+- D320　[机器啥都包办了，活人怎么防着被养成宠物？](FIELD-5.zh-CN.md#d320)
+- D126　[老本行被软件顶了，怎么拆出活人肯买的活？](FIELD-2.zh-CN.md#d126)
+- D012　[没零钱或手头紧，怎么换东西和拿手艺换饭？](FIELD-1.zh-CN.md#d012)
+- D085　[吵架对象拿 AI 截图压你：“机器都判我占理！”咋破？](FIELD-2.zh-CN.md#d085)
+- D194　[一整天没人找我，觉得自己多余怎么办？](FIELD-4.zh-CN.md#d194)
 
 **[收入断了，先看这里](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#bridge)**　[今天没饭钱](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#local) · [算这周的账](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#cash) · [赚第一笔钱](BOOK.zh-CN.md#b20) · [七天没收入](BOOK.zh-CN.md#b21) · [今晚找点乐子](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#tonight)
 
-**[从头读 →](BOOK.zh-CN.md#o01) · [十章正文](BOOK.zh-CN.md#b00)**
+<details>
+<summary>展开试读　/　D017　没导航在陌生街区怎么认路？</summary>
 
-[按情况速查](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#find) · [连续阅读](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#vol) · [出处](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#bibliography) · [中英对照目录](read/README.md)
+屏幕一黑先停步。别靠门牌号递增找方向（老街常跳号重编），也别盲信“往宽路走就通”（宽路照样撞上断头河岸或封闭园区）。先就近走到**一个能亲眼核实位置的确定点**：两块路名牌交叉的十字路口、地铁口街区图、公交站牌，或小票上印着详细地址的便利店。
 
-## 目录
+**只问下一段路，并当场复述地标和方向**——“直走到第二个红绿灯，见绿招牌药店右拐，对吧？”对方点头再走，到药店再问下一段。
 
-### 假如机器把正经活儿全包了，咱们怎么过日子
+从确认点试走没把握的支路怎么办：动身前记住身后路口的显眼招牌并看表；走十来分钟没见预期路牌或岔口变乱，**立刻贴着刚走过来的同一侧人行道原路退回确认点**，别穿小巷赌近道。
 
-- O1　[买盒拼图回来，打开一看机器已经替你拼好粘牢了](BOOK.zh-CN.md#o01)
-- O2　[没班上以后，“我在开会”这张挡箭牌没了](BOOK.zh-CN.md#o02)
-- O3　[眼下最划算的一笔赌注，是活得够久](BOOK.zh-CN.md#o03)
-- O4　[机器越能干，世上就越缺合法的倒霉蛋](BOOK.zh-CN.md#o04)
-- O5　[亲戚被 AI 哄成了民间奇才](BOOK.zh-CN.md#o05)
-- O6　[孩子问将来也没班上还写作业干嘛](BOOK.zh-CN.md#o06)
-- O7　[八十集定制剧找不着人一块儿骂反派](BOOK.zh-CN.md#o07)
-- O8　[别人怎么连不上班都这么上进？](BOOK.zh-CN.md#o08)
+> **现场验证**　两条相交路名能锁定平面位置，而门牌跳号与断头宽路在城里很常见；受阻即原路退回已知节点，才不会把转向误差越叠越大。
 
-### 序
+[出处与相关问题](FIELD-1.zh-CN.md#d017)
 
-- 00　[人要是没那么“有用”了，活着还能图点啥？](BOOK.zh-CN.md#b00)
+</details>
 
-### 第一章 机器越快人越累，这事儿不对劲
+**[常用工具](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#desk)**
 
-- 01　[大模型隔三差五发新版，到底追不追？](BOOK.zh-CN.md#b01)
-- 02　[都在聊“大睡理论”，可我没资格睡大觉，明天真失业了怎么办？](BOOK.zh-CN.md#b02)
-- 03　[AI 替我省出来的那俩小时，到底让谁给吞了？](BOOK.zh-CN.md#b03)
+- [随身路线卡](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#maplab) · [随身联络卡](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#contact) · [指给对方看](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#point) · [用拇指估距离](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#sight) · [用脚步量街道](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#pacing)
+- [当面算账](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#market) · [七天收支表](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#cash) · [单干月账与实际时薪](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#solo) · [摆摊每天要卖几单](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#cart) · [给自己发工资](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#payday) · [算一单活](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#shift) · [报价单](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#offer)
+- [三行拍板卡](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#decide) · [合买的东西怎么分](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#buyout) · [加薪和通勤怎么算](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#commute) · [家庭照护排班表](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#rota) · [办事用语](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#words)
+- [用五个黑键写四小节](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#melody) · [五格分镜表](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#slate)
 
-### 第二章 活儿不好干、钱不好挣的时候怎么办
+## 手册目录
 
-- 04　[客户拿份机器初稿来砍半价，这活儿接不接？](BOOK.zh-CN.md#b04)
-- 05　[老本行眼瞅着干不动了，要不要换个活儿？](BOOK.zh-CN.md#b05)
+### [卷一　肉身出厂本领](FIELD-1.zh-CN.md#v1)
 
-### 第三章 真不用上班了，这一天天怎么混才不发慌
+**[01　当面买卖与离线算账](FIELD-1.zh-CN.md#m01)**　[D001–D016](FIELD.zh-CN.md#m01)
 
-- 06　[光坐着听歌，过不了几天手就痒了](BOOK.zh-CN.md#b06)
-- 07　[做完不留“成果”的事，偏偏最解乏](BOOK.zh-CN.md#b07)
+- D002　[摊位没贴价签，怎么开口问价不吃亏？](FIELD-1.zh-CN.md#d002)
+- D003　[找回一把零钱有人催，怎么当场点清？](FIELD-1.zh-CN.md#d003)
 
-### 第四章 亲手折腾的乐子，今晚就能坐下来开张
+**[02　方位、天气与空间直觉](FIELD-1.zh-CN.md#m02)**　[D017–D032](FIELD.zh-CN.md#m02)
 
-- 08　[想做饭、画画、做音乐、写小说、拍没有 AI 的短片，第一下怎么动手](BOOK.zh-CN.md#b08)
-- 09　[机器早就赢了世界冠军，普通人还练什么、怎么借它的力](BOOK.zh-CN.md#b09)
+- D017　[没导航在陌生街区怎么认路？](FIELD-1.zh-CN.md#d017)
+- D020　[没网没信号，跟同伴走散怎么碰头？](FIELD-1.zh-CN.md#d020)
 
-### 第五章 是你亲手做的，撞上误判怎么接招
+**[03　家务全包以后的日子](FIELD-1.zh-CN.md#m03)**　[D033–D048](FIELD.zh-CN.md#m03)
 
-- 10　[辛辛苦苦自己写的，被说成“像 AI 写的”怎么办](BOOK.zh-CN.md#b10)
-- 11　[全靠自己拍板，还是拉机器唱个二重唱](BOOK.zh-CN.md#b11)
+- D033　[扫地机把屋里管得一尘不染，为啥我住着像外人？](FIELD-1.zh-CN.md#d033)
+- D035　[全屋家电说话比我还多，怎么让催命提示音闭嘴？](FIELD-1.zh-CN.md#d035)
 
-### 第六章 别光顾着喂屏幕，你这身零件也得吃饭睡觉
+**[04　五官、手脚和身体的感觉](FIELD-1.zh-CN.md#m04)**　[D049–D064](FIELD.zh-CN.md#m04)
 
-- 12　[机器替你读了书，总不能连午饭也替你嚼了](BOOK.zh-CN.md#b12)
-- 13　[别陪一个没有眼皮的东西熬夜，真不舒服也别在家瞎猜硬扛](BOOK.zh-CN.md#b13)
+- D049　[天天只摸光滑玻璃屏手指变笨，怎么唤醒灵长类巧手？](FIELD-1.zh-CN.md#d049)
+- D054　[独居打字三天没开嗓，一说话声音又干又飘，怎么两分钟开嗓？](FIELD-1.zh-CN.md#d054)
 
-### 第七章 屏幕里那个捧哏太甜，门外头的活人还得留着
+### [卷二　活人江湖与群体结盟](FIELD-2.zh-CN.md#v2)
 
-- 14　[身边有个永远夸你对的马屁精，真朋友看着就变讨厌了](BOOK.zh-CN.md#b14)
-- 15　[家门口五百米的熟脸，还有没东西坏也能去坐坐的修理摊](BOOK.zh-CN.md#b15)
+**[05　开口说话、识人与破冰](FIELD-2.zh-CN.md#m05)**　[D065–D080](FIELD.zh-CN.md#m05)
 
-### 第八章 随手能干的十件小事与常见卡壳速查
+- D065　[当面说话没撤回键，嘴瓢说错话怎么救场？](FIELD-2.zh-CN.md#d065)
+- D066　[跟机器下惯了命令，对活人说话太冲怎么改？](FIELD-2.zh-CN.md#d066)
 
-- 16　[哪怕半点优势都没剩，今天做起来也不亏的十件小事](BOOK.zh-CN.md#b16)
-- 17　[常见卡壳速查：哪儿别扭翻哪儿](BOOK.zh-CN.md#b17)
+**[06　求爱、养娃与代际防忽悠](FIELD-2.zh-CN.md#m06)**　[D081–D096](FIELD.zh-CN.md#m06)
 
-### 第九章 没资格睡大觉的人：今天活儿断了，先把这礼拜和下个月接上
+- D081　[网上聊得深情机灵，怀疑是 AI 代聊怎么办？](FIELD-2.zh-CN.md#d081)
+- D083　[习惯了百依百顺的虚拟伴侣，嫌真对象烦怎么办？](FIELD-2.zh-CN.md#d083)
 
-- 18　[周一看着总账还能剩一百四，周三中午先差了八十](BOOK.zh-CN.md#b18)
-- 19　[今天就没米下锅，被窗口一句“不归我们管”挡回来怎么接话](BOOK.zh-CN.md#b19)
-- 20　[没熟人、走不开身，一单活怎么从开口报价干到现钱落袋](BOOK.zh-CN.md#b20)
-- 21　[第七天还是零进账，而且十二单也填不上房租——走不开的人怎么熬过空窗期](BOOK.zh-CN.md#b21)
+**[07　小团体合伙、吵架与分账](FIELD-2.zh-CN.md#m07)**　[D097–D112](FIELD.zh-CN.md#m07)
 
-### 第十章 没了优势以后，怎么在世上过得舒服又好玩
+- D097　[俩人合伙图省事“五五平分”，谁来打破僵局？](FIELD-2.zh-CN.md#d097)
+- D100　[合租或共用工坊，总有人装死不搞公共卫生怎么治？](FIELD-2.zh-CN.md#d100)
 
-- 22　[椅子上衣服没洗也没关系——不当优等生，好玩的事才刚开始](BOOK.zh-CN.md#b22)
-- 23　[点开就能玩的六个零花销小游戏](BOOK.zh-CN.md#b23)
-- 24　[随身带走的三件小工具](BOOK.zh-CN.md#b24)
+**[08　生计止血与机构周旋](FIELD-2.zh-CN.md#m08)**　[D113–D128](FIELD.zh-CN.md#m08)
+
+- D114　[离职谈话递来文件，签字前先核哪几样？](FIELD-2.zh-CN.md#d114)
+- D118　[打客服全被机器绕圈，怎么接通活人？](FIELD-2.zh-CN.md#d118)
+
+### [卷三　判断、拍板与驯机](FIELD-3.zh-CN.md#v3)
+
+**[09　记性、专注与查证](FIELD-3.zh-CN.md#m09)**　[D129–D144](FIELD.zh-CN.md#m09)
+
+- D131　[走进厨房突然忘了拿啥，怎么当场拽回来？](FIELD-3.zh-CN.md#d131)
+- D137　[听见“风险翻倍、暴涨 300%”，怎么一分钟拆穿？](FIELD-3.zh-CN.md#d137)
+
+**[10　信息不全时的人生大拍板](FIELD-3.zh-CN.md#m10)**　[D145–D160](FIELD.zh-CN.md#m10)
+
+- D145　[看了十页“利弊分析”还是不敢拍板，这步该快还是该慢？](FIELD-3.zh-CN.md#d145)
+- D147　[一件事已砸进三年心血，明知没戏了怎么狠心止损？](FIELD-3.zh-CN.md#d147)
+
+**[11　驯机术与生活暗房](FIELD-3.zh-CN.md#m11)**　[D161–D176](FIELD.zh-CN.md#m11)
+
+- D161　[怎么使唤 AI 干苦力，又不沦为替它返工的长工？](FIELD-3.zh-CN.md#d161)
+- D162　[软件总顺着我猛夸高明，怎么逼它讲难听实话？](FIELD-3.zh-CN.md#d162)
+
+**[12　古法手艺与创作](FIELD-3.zh-CN.md#m12)**　[D177–D192](FIELD.zh-CN.md#m12)
+
+- D177　[零底子不靠生成软件，拿铅笔怎么画出第一张真画？](FIELD-3.zh-CN.md#d177)
+- D178　[不懂乐谱也没学过乐器，怎么自己做出一段真曲子？](FIELD-3.zh-CN.md#d178)
+
+### [卷四　无用、搞砸、告别与自主](FIELD-4.zh-CN.md#v4)
+
+**[13　极度清闲与没意义感](FIELD-4.zh-CN.md#m13)**　[D193–D208](FIELD.zh-CN.md#m13)
+
+- D194　[一整天没人找我，觉得自己多余怎么办？](FIELD-4.zh-CN.md#d194)
+- D196　[学啥爱好机器都比我强，还有啥意思？](FIELD-4.zh-CN.md#d196)
+
+**[14　犯错、出丑与善后](FIELD-4.zh-CN.md#m14)**　[D209–D224](FIELD.zh-CN.md#m14)
+
+- D209　[当众平地绊了一跤，怎么体面破局？](FIELD-4.zh-CN.md#d209)
+- D210　[消息发错群、吐槽发到正主脸上，怎么止损？](FIELD-4.zh-CN.md#d210)
+
+**[15　变老、照料、告别与记住](FIELD-4.zh-CN.md#m15)**　[D225–D240](FIELD.zh-CN.md#m15)
+
+- D225　[流行拿 AI 复活逝者语音视频，怎么提前立好自家规矩？](FIELD-4.zh-CN.md#d225)
+- D226　[儿女装满屋看护探头盯着我，怎么既保平安又不活成标本？](FIELD-4.zh-CN.md#d226)
+
+**[16　碳基私产，哪些事留给自己](FIELD-4.zh-CN.md#m16)**　[D241–D256](FIELD.zh-CN.md#m16)
+
+- D241　[情书、求爱和“我想你了”，为什么不让机器代笔？](FIELD-4.zh-CN.md#d241)
+- D242　[智能音箱讲故事字正腔圆，为什么睡前十分钟不让给喇叭？](FIELD-4.zh-CN.md#d242)
+
+### [卷五　临场应变、谋生与自主权](FIELD-5.zh-CN.md#v5)
+
+**[17　没工具、没信号，临场应变](FIELD-5.zh-CN.md#m17)**　[D257–D272](FIELD.zh-CN.md#m17)
+
+- D257　[挂画或装隔板没水平仪，怎么靠半杯水和一串钥匙找平？](FIELD-5.zh-CN.md#d257)
+- D258　[隔着河或马路过不去，怎么站原地眨两下眼估出有多远？](FIELD-5.zh-CN.md#d258)
+
+**[18　草木虫兽与四时风物](FIELD-5.zh-CN.md#m18)**　[D273–D288](FIELD.zh-CN.md#m18)
+
+- D273　[屋里飞进一只大飞蛾，怎么不尖叫不拍扁，体面请它出门？](FIELD-5.zh-CN.md#d273)
+- D274　[养花总被自己浇死，怎么靠掂盆戳土管住手？](FIELD-5.zh-CN.md#d274)
+
+**[19　靠自己接活，够不够养家？](FIELD-5.zh-CN.md#m19)**　[D289–D304](FIELD.zh-CN.md#m19)
+
+- D289　[还在上班但岗位悬了，怎么判断该动手准备了？](FIELD-5.zh-CN.md#d289)
+- D290　[想摆摊或开小店养家，怎么算一天卖几单才不赔？](FIELD-5.zh-CN.md#d290)
+
+**[20　人和算法，谁说了算？](FIELD-5.zh-CN.md#m20)**　[D305–D320](FIELD.zh-CN.md#m20)
+
+- D305　[自己写的字，被判成 AI 写的咋办？](FIELD-5.zh-CN.md#d305)
+- D306　[AI 三分钟出的方案，让下班前干完咋接？](FIELD-5.zh-CN.md#d306)
+
+## 延伸阅读
+
+> 你去玩具店买一盒一千块的拼图，打开盒子一看，里头已经整整齐齐全给你拼好粘牢了，还贴了张纸条：“已由人工智能为您瞬间完成，帮您节省十二小时！”你是会感激涕零，还是会找老板退钱？
+
+[从头读](BOOK.zh-CN.md#o01) · [十章正文](BOOK.zh-CN.md#b00) · [延伸阅读](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#stories) · [64 个专题](MANUAL.zh-CN.md) · [填写表](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#forms) · [练习](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#quiz)
 
 <a id="downloads"></a>
 
-## 阅读与下载
+## 离线下载
 
-[中文 PDF](Carbon-Book-zh.pdf) · [English PDF](Carbon-Book-en.pdf) · [中文电子书](Carbon-Book-zh.epub) · [English EPUB](Carbon-Book-en.epub) · [双语离线版](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#downloads)
+| 内容 | 简体中文 | English |
+| --- | --- | --- |
+| 词典版 · 320 | [PDF](Carbon-Field-zh.pdf) · [EPUB](Carbon-Field-zh.epub) · [Anki](Carbon-Field-zh.apkg) | [PDF](Carbon-Field-en.pdf) · [EPUB](Carbon-Field-en.epub) · [Anki](Carbon-Field-en.apkg) |
+| 延伸阅读 | [PDF](Carbon-Book-zh.pdf) · [EPUB](Carbon-Book-zh.epub) | [PDF](Carbon-Book-en.pdf) · [EPUB](Carbon-Book-en.epub) |
+| 专题与练习 | [PDF](Carbon-Manual-zh.pdf) · [EPUB](Carbon-Manual-zh.epub) · [Anki](Carbon-Manual-zh.apkg) | [PDF](Carbon-Manual-en.pdf) · [EPUB](Carbon-Manual-en.epub) · [Anki](Carbon-Manual-en.apkg) |
 
-### 速查附录
-
-[64 条速查](MANUAL.zh-CN.md) · [表格](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#forms) · [自查](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#quiz) · [PDF](Carbon-Manual-zh.pdf) · [EPUB](Carbon-Manual-zh.epub) · [Anki](Carbon-Manual-zh.apkg)
+[中英离线全套 ZIP](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide/releases/latest/download/Carbon-Survival-Guide-offline.zip) · [双语离线网页](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#downloads) · [依据与出处](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh#grounds)
 
 ## 纠错与版本
 
