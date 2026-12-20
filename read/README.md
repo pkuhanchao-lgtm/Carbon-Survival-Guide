@@ -1,5 +1,7 @@
 # Carbon Survival Guide · 碳基生存指南
 
+[碳基生存指南 · 320](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/read/zh/field.html) · [Carbon Survival Guide · 320](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/read/en/field.html)
+
 [English](../BOOK.md) · [简体中文](../BOOK.zh-CN.md) · [Reader](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=en) · [阅读器](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/?lang=zh)
 
 | # | English | 简体中文 |
